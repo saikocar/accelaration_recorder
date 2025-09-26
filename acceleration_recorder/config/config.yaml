@@ -1,0 +1,4 @@
+output_dir: '/home/sit/acceleration_recorder/csv/'
+kinematics_topic: '/localization/kinematic_state'
+accel_topic: '/api/vehicle/kinematics'
+
